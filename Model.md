@@ -1,0 +1,1 @@
+Pada car simulator, digunakan model mobile robot dengan konfigurasi 4 roda
