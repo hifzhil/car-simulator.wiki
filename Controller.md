@@ -16,9 +16,13 @@ Diterapkan 2 tipe kontroller yang tersedia di Robot Operating System (ROS)
 
 How to do :
 * Buat transmission sebagai hardware interface
+
 https://github.com/hifzhil/car-simulator/blob/main/Documentation/Image/throttle_trans.png
+
 * Deskripsikan parameter kontroller 
+
 https://github.com/hifzhil/car-simulator/blob/main/Documentation/Image/throttle_controller.png
+
 ### joint_trajectory_controller -> steering -> Kontrol lateral
 [joint_trajectory_controller](http://wiki.ros.org/joint_trajectory_controller)
 
@@ -26,6 +30,9 @@ https://github.com/hifzhil/car-simulator/blob/main/Documentation/Image/throttle_
 
 How to do :
 * Buat transmission sebagai hardware interface :
+
 ![](https://github.com/hifzhil/car-simulator/blob/main/Documentation/Image/steer_trans.png)
+
 * Deskripsikan parameter kontroller :
+
 ![](https://github.com/hifzhil/car-simulator/blob/main/Documentation/Image/steer_controller.png)
