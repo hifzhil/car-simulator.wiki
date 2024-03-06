@@ -1,4 +1,5 @@
-### Pada kasus mobile robot, teknik modeling yang digunakan adalah Dinamics Modeling. Teknik kontrol yang biasa digunakan pada dinamics modeling adalah model-based control techniques, yang dibagi menjadi lateral dan longitudinal.
+## Design Controller 
+ Pada kasus mobile robot, teknik modeling yang digunakan adalah Dinamics Modeling. Teknik kontrol yang biasa digunakan pada dinamics modeling adalah model-based control techniques, yang dibagi menjadi lateral dan longitudinal. 
 
 ## Lateral
  Fungsi utama dari kontrol lateral adalah untuk menghasilkan sudut kemudi yang tepat, sehingga memungkinkan objek kendali mengikuti lintasan (trajectory) yang diinginkan dan meminimalisir kesalahan arah pergerakan (heading error). Pada autonomous vehicle, kontrol lateral akan mengendalikan steering. 
