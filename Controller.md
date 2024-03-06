@@ -11,12 +11,8 @@ Diterapkan 2 tipe kontroller yang tersedia di Robot Operating System (ROS)
 
 ### diff_drive_controller -> throttle -> Kontrol longitudinal
 [diff_drive_controller](https://wiki.ros.org/diff_drive_controller?distro=noetic)
-
-`    steer_controller:`
-        `type: "position_controllers/JointTrajectoryController"`
-        `joints:`
-            `- front_right_steer_joint`
-            `- front_left_steer_joint`
+![](https://github.com/hifzhil/car-simulator/blob/main/Documentation/Image/Throttle.png)
 
 ### joint_trajectory_controller -> steering -> Kontrol lateral
 [joint_trajectory_controller](http://wiki.ros.org/joint_trajectory_controller)
+![](https://github.com/hifzhil/car-simulator/blob/main/Documentation/Image/steering.png)
