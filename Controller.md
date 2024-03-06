@@ -1,0 +1,1 @@
+Menggunakan 2 controller yang tersedia di ros [joint_trajectory_controller](http://wiki.ros.org/joint_trajectory_controller)
