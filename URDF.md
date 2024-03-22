@@ -21,3 +21,9 @@ This is an URDF file of it :
 
 
 
+
+## Xacro
+A xacro is the format that make your URDF more clean and easy to maintain. A xacro is an writen like an URDF but with the format file .xacro, with some additional syntax. 
+
+
+I will explain my model structure at this time. With an xacro format, creating a new mobile robot is a simple. The vehicle_properties.urdf.xacro file describing all your robot dimentions. 
